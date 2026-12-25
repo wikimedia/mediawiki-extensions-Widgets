@@ -1,0 +1,17 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"widgets-desc": "وکی منتظمین کوں {{ns:widget}} نام تھاں دے ورقیاں وچ ترمیم کر کے وکی وچ آزاد صورت وجیٹس شامل کرݨ دی اجازت ݙیندے۔ برادری دے بݨائے وجیٹس [http://www.mediawikiwidgets.org/Main_Page MediaWikiWidgets.org] تے مل سڳدن۔",
+	"widgets-error": "[[{{ns:widget}}:$1|وجیٹ $1]] وچ خرابی",
+	"group-widgeteditor": "وجٹ مدیر",
+	"group-widgeteditor-member": "{{GENDER:$1|وجٹ مدیر}}",
+	"grouppage-widgeteditor": "{{ns:project}}:وجٹ_مدیر",
+	"action-editwidgets": "وجیٹ بݨاؤ تے ترمیم کرو",
+	"right-editwidgets": "<code>{{ns:widget}}</code> نام تھاں وچ [https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:Widgets وجیٹس] بݨاؤ تے ترمیم کرو",
+	"grant-editwidgets": "وجٹ بݨاؤ تے ترمیم کرو",
+	"widgets-config-useflaggedrevs": "وجیٹ حفاظت کیتے FlaggedRevs توسیع دا مستحکم نسخہ ورتݨ کیتے اینکوں سچا مقرر کرو",
+	"widgets-config-compiledir": "کمپائل شدہ سانچیاں دی سانبھ کیتے طے شدہ ڈائریکٹری مقرر کرو"
+}
